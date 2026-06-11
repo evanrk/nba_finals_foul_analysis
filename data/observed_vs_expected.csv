@@ -1,0 +1,7 @@
+game,teamTricode,DRIVES,DRIVE_FTA,expected_DRIVE_FTA,obs_minus_exp_FTA
+Game 1,NYK,61,2,5.39,-3.39
+Game 1,SAS,54,2,4.77,-2.77
+Game 2,NYK,44,4,3.89,0.11
+Game 2,SAS,49,8,4.33,3.67
+Game 3,NYK,57,0,5.03,-5.03
+Game 3,SAS,52,12,4.59,7.41

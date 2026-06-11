@@ -1,0 +1,7 @@
+game,teamTricode,DRIVES,DRIVE_FGA,driving,DRIVE_FTA,FTA,driving<=DRIVES,driving<=DRIVE_FGA,DRIVE_FTA<=FTA
+Game 1,NYK,61,31,22,2,18,True,True,True
+Game 1,SAS,54,26,16,2,25,True,True,True
+Game 2,NYK,44,22,18,4,21,True,True,True
+Game 2,SAS,49,21,20,8,27,True,True,True
+Game 3,NYK,57,31,21,0,22,True,True,True
+Game 3,SAS,52,25,19,12,32,True,True,True

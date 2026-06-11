@@ -1,0 +1,14 @@
+# gstack tooling state (local only)
+.gstack/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
